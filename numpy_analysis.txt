@@ -1,0 +1,20 @@
+NUMPY WEATHER / SALES MATRIX ANALYSIS
+=============================================
+Original 1D array shape: (120,)
+30-day matrix shape: (30, 4)
+Weekly view shape: (3, 10, 4)
+
+Row-wise sums (first 5 days): [2067. 1297. 2129. 1647. 2163.]
+Row-wise means (first 5 days): [516.75 324.25 532.25 411.75 540.75]
+Column sums: [18155. 15577. 18410. 13422.]
+Column means: [605.17 519.23 613.67 447.4 ]
+Column standard deviations: [245.05 248.26 260.85 250.66]
+City with highest total: Raipur
+
+Second week view shape: (10, 4)
+Raipur values in first week: [960. 800. 566. 187. 763. 869. 905. 260. 352. 574.]
+90th percentile threshold: 915.30
+Outlier values above 90th percentile: [960. 971. 956. 975. 931. 918. 940. 997. 971. 921. 962. 978.]
+Column medians used for invalid values: [610.  535.  584.  392.5]
+Percentage share for day 1: [ 9.77 25.88 46.44 17.9 ]
+Values with 5% tax for day 1: [ 212.1   561.75 1008.    388.5 ]
